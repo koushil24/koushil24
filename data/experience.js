@@ -5,9 +5,12 @@ D.experience = [
   "org": "AVANA Electrosystems Ltd.",
   "dates": "Sep 2026 – Present",
   "points": [
-   "Working on the numerical protection relay testing line; observing and learning complete relay testing procedures.",
-   "Programming pre-written firmware onto processor boards using MPLAB and a PICkit programmer.",
-   "Testing converter boards (voltage and current) and performing digital I/O tests."
+   "Work on numerical protection relay testing, including numerical overcurrent and earth-fault protection relays.",
+   "Relay testing and inspection, with exposure to relay configuration and settings.",
+   "CT-related testing and calibration exposure.",
+   "Digital input and trip circuit supervision testing.",
+   "Relay PCB and electronic board identification; processor and converter board testing, including loading pre-written firmware with MPLAB and a PICkit programmer.",
+   "Testing documentation and inspection, quality checks and dispatch-related activities."
   ]
  },
  {
