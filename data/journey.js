@@ -23,7 +23,7 @@ D.journey = [
  [
   "BE",
   "B.E. in EEE (VTU)",
-  "Final stage, completing remaining papers"
+  "Degree pending (clearing remaining papers)"
  ],
  [
   "2025–26",

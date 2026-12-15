@@ -1,12 +1,12 @@
 window.D=window.D||{};
 D.learning = {
  "now": [
-  "Protection relay testing",
-  "Electrical protection",
-  "Power systems",
   "IEC 61850 / GOOSE",
-  "SCADA and automation",
-  "AI for Electrical Engineering"
+  "Advanced SCADA and automation",
+  "OMICRON and Doble relay testing platforms (interest)",
+  "Advanced protection coordination",
+  "Substation commissioning",
+  "AI applications in Electrical Engineering"
  ],
  "next": [
   "Advanced relay testing and commissioning",
@@ -15,7 +15,6 @@ D.learning = {
   "PCM600",
   "MiCOM S1",
   "SEL",
-  "OMICRON / Doble",
   "Deeper IEC 61850 / SAS"
  ]
 };

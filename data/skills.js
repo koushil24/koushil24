@@ -1,83 +1,81 @@
 window.D=window.D||{};
 D.skills = {
- "cats": [
+ "levels": [
   {
-   "n": "Electrical Engineering",
-   "p": [
-    "Solar plant EPC and O&M",
-    "Switchgear, transformers, ACBs and VCBs",
-    "Inverters and SMBs",
-    "Wiring and control panel installation",
-    "Preventive and breakdown maintenance"
-   ],
-   "l": [
-    "Power systems",
-    "CT / PT fundamentals"
+   "k": "p",
+   "t": "Practical experience / hands-on exposure",
+   "d": "Work I have actually performed.",
+   "groups": [
+    {
+     "g": "Protection relay testing at AVANA",
+     "i": [
+      "Numerical overcurrent and earth fault relay testing",
+      "NPA 122/122N and NPA 422 numerical protection relays",
+      "Relay settings and front-end configuration",
+      "Digital Input (DI) testing",
+      "Trip Circuit Supervision (TCS) testing",
+      "Relay calibration and testing procedures",
+      "Processor board and converter board testing exposure",
+      "PCB identification and basic electronic troubleshooting",
+      "Loading pre-written firmware with MPLAB and a PICkit programmer",
+      "Testing documentation, final inspection and quality checks"
+     ]
+    },
+    {
+     "g": "Testing instruments",
+     "i": [
+      "Fluke 17B+ digital multimeter",
+      "Numerical protection relay testing equipment / secondary injection test setup"
+     ]
+    },
+    {
+     "g": "Earlier roles and tools",
+     "i": [
+      "Solar plant EPC and O&M, including SCADA monitoring",
+      "Switchgear, transformers, ACBs and VCBs (solar plant O&M)",
+      "PCBA testing and conformal coating",
+      "AutoCAD Electrical, NI Multisim and Proteus",
+      "MS Excel, Word and PowerPoint",
+      "ChatGPT and Claude for learning, research and documentation",
+      "Building websites with HTML, CSS, JavaScript and GitHub Pages (AI-assisted)"
+     ]
+    }
    ]
   },
   {
-   "n": "Protection and Relay Testing",
-   "p": [
-    "Numerical overcurrent and earth-fault relay testing",
-    "Relay testing and inspection",
-    "Relay configuration and settings (exposure)",
-    "CT-related testing and calibration (exposure)",
-    "Digital input and trip circuit supervision testing",
-    "Testing documentation and inspection"
-   ],
-   "l": [
-    "Overcurrent and earth-fault protection",
-    "Protection coordination",
-    "Transformer protection"
-   ],
-   "pn": [
-    "Advanced relay testing and commissioning",
-    "Transformer / EHV protection",
-    "Relay software: DIGSI 5, PCM600, MiCOM S1, SEL",
-    "Test sets: OMICRON / Doble"
+   "k": "w",
+   "t": "Working knowledge",
+   "d": "Concepts I understand; not yet applied as independent professional work.",
+   "groups": [
+    {
+     "g": "",
+     "i": [
+      "CT and PT fundamentals",
+      "Overcurrent and earth fault protection principles",
+      "Protection relay operating principles",
+      "Protection coordination fundamentals",
+      "Electrical testing and measurement",
+      "Basic SCADA and substation automation concepts"
+     ]
+    }
    ]
   },
   {
-   "n": "Automation and SCADA",
-   "p": [
-    "SCADA monitoring (solar plant O&M)"
-   ],
-   "l": [
-    "IEC 61850 and GOOSE",
-    "SCADA and automation",
-    "Substation automation"
-   ],
-   "pn": [
-    "Advanced IEC 61850 / SAS"
-   ]
-  },
-  {
-   "n": "Electronics and PCB",
-   "p": [
-    "PCBA testing and assembly",
-    "Relay PCB and electronic board identification",
-    "Processor and converter board testing",
-    "Loading pre-written firmware with MPLAB and PICkit",
-    "Conformal coating and QC support"
-   ]
-  },
-  {
-   "n": "Software and Engineering Tools",
-   "p": [
-    "AutoCAD Electrical",
-    "NI Multisim",
-    "Proteus",
-    "MS Excel, Word and PowerPoint"
-   ]
-  },
-  {
-   "n": "AI and Digital Tools",
-   "p": [
-    "ChatGPT and Claude for learning, research and documentation",
-    "Website building with HTML, CSS, JavaScript and GitHub Pages (AI-assisted)"
-   ],
-   "l": [
-    "AI for Electrical Engineering"
+   "k": "l",
+   "t": "Currently learning / future interests",
+   "d": "Not professional experience.",
+   "groups": [
+    {
+     "g": "",
+     "i": [
+      "IEC 61850 and GOOSE",
+      "Advanced SCADA and automation",
+      "OMICRON and Doble relay testing platforms (interest only)",
+      "Advanced protection coordination",
+      "Substation commissioning",
+      "AI applications in Electrical Engineering"
+     ]
+    }
    ]
   }
  ],

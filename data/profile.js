@@ -38,7 +38,7 @@ D.profile = {
   [
    "B.E. in Electrical & Electronics Engineering (VTU)",
    "Vidya Vikas Institute of Engineering & Technology, Mysuru",
-   "Final stage, completing remaining papers"
+   "Degree pending (clearing remaining papers)"
   ],
   [
    "Diploma in Electrical & Electronics Engineering",

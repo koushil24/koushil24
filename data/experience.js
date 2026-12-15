@@ -5,12 +5,11 @@ D.experience = [
   "org": "AVANA Electrosystems Ltd.",
   "dates": "Sep 2026 – Present",
   "points": [
-   "Work on numerical protection relay testing, including numerical overcurrent and earth-fault protection relays.",
-   "Relay testing and inspection, with exposure to relay configuration and settings.",
-   "CT-related testing and calibration exposure.",
-   "Digital input and trip circuit supervision testing.",
-   "Relay PCB and electronic board identification; processor and converter board testing, including loading pre-written firmware with MPLAB and a PICkit programmer.",
-   "Testing documentation and inspection, quality checks and dispatch-related activities."
+   "Numerical protection relay testing, including numerical overcurrent and earth fault relays (NPA 122/122N and NPA 422).",
+   "Relay settings, front-end configuration, calibration and testing procedures; CT-related testing and calibration exposure.",
+   "Digital Input (DI) and Trip Circuit Supervision (TCS) testing.",
+   "Processor board and converter board testing exposure; PCB identification and basic electronic troubleshooting; loading pre-written firmware with MPLAB and a PICkit programmer.",
+   "Testing documentation, final inspection, quality checks and dispatch-related activities."
   ]
  },
  {

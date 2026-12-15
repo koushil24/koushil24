@@ -122,3 +122,6 @@ a.pl{display:block}a.pl .pimg{cursor:pointer;transition:transform .25s,border-co
 .lv{margin:14px 0 6px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.sg{margin-bottom:22px}.sg .card{display:block}.sg .card .sub{margin-top:0}.sg .chips li{font-size:13px}
 [data-theme=light] .legend .p,[data-theme=light] .lv.p{color:#0a6b35}[data-theme=light] .legend .l,[data-theme=light] .lv.l{color:#8a4300}[data-theme=light] .legend .n,[data-theme=light] .lv.n{color:#3a4fb0}
 @media(min-width:1440px){.wrap{max-width:1180px}}.ci img{object-fit:cover;object-position:top}
+
+.sg3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:22px}.lvl{border-top:3px solid var(--bd)}.lvl.p{border-top-color:#3ddc84}.lvl.w{border-top-color:#7fb3ff}.lvl.l{border-top-color:var(--ac)}.lvl .sub{margin:0 0 4px;font-size:18px}.lvl>.s{margin:0 0 6px}.el2{margin:0 0 8px;padding-left:18px;font-size:14px}.el2 li{margin:5px 0}
+.legend .w,.lv.w,em.w{color:#7fb3ff}[data-theme=light] .legend .w,[data-theme=light] .lv.w,[data-theme=light] em.w{color:#2f56b8}@media(max-width:1000px){.sg3{grid-template-columns:1fr}}
