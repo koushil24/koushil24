@@ -25,14 +25,14 @@ D.skills = {
      "g": "Testing instruments",
      "i": [
       "Fluke 17B+ digital multimeter",
-      "Numerical protection relay testing equipment / secondary injection test setup"
+      "Secondary injection testing setup"
      ]
     },
     {
      "g": "Earlier roles and tools",
      "i": [
       "Solar plant EPC and O&M, including SCADA monitoring",
-      "Switchgear, transformers, ACBs and VCBs (solar plant O&M)",
+      "Some practical exposure to transformers, ACBs, VCBs and switchgear (previous solar plant work)",
       "PCBA testing and conformal coating",
       "AutoCAD Electrical, NI Multisim and Proteus",
       "MS Excel, Word and PowerPoint",
